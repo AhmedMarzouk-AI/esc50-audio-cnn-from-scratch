@@ -2,6 +2,7 @@ __pycache__/
 *.pyc
 .venv/
 data/
+!data/README.md
 artifacts/
 *.npz
 *.pt
