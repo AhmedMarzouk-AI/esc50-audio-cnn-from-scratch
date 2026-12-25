@@ -1,0 +1,501 @@
+{
+  "dataset": "ESC-50 (Piczak 2015), 2000 clips, 50 classes, 5 official folds",
+  "input": {
+    "n_mels": 64,
+    "n_frames": 108,
+    "sample_rate": 22050
+  },
+  "epochs": 22,
+  "seed": 0,
+  "folds": [
+    {
+      "fold": 1,
+      "accuracy": 0.655,
+      "macro_f1": 0.6410071500865686,
+      "train_seconds": 0.0,
+      "n_parameters": 595154,
+      "baselines": {
+        "majority": {
+          "accuracy": 0.02,
+          "macro_f1": 0.000784313725490196
+        },
+        "logreg": {
+          "accuracy": 0.41,
+          "macro_f1": 0.40078783195387047
+        },
+        "knn": {
+          "accuracy": 0.3525,
+          "macro_f1": 0.3227920358302934
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.635,
+      "macro_f1": 0.6210869450915217,
+      "train_seconds": 572.8,
+      "n_parameters": 595154,
+      "baselines": {
+        "majority": {
+          "accuracy": 0.02,
+          "macro_f1": 0.000784313725490196
+        },
+        "logreg": {
+          "accuracy": 0.3525,
+          "macro_f1": 0.344950442230628
+        },
+        "knn": {
+          "accuracy": 0.345,
+          "macro_f1": 0.3152192171538248
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.635,
+      "macro_f1": 0.624333848507425,
+      "train_seconds": 561.0,
+      "n_parameters": 595154,
+      "baselines": {
+        "majority": {
+          "accuracy": 0.02,
+          "macro_f1": 0.000784313725490196
+        },
+        "logreg": {
+          "accuracy": 0.44,
+          "macro_f1": 0.4231491136883471
+        },
+        "knn": {
+          "accuracy": 0.3225,
+          "macro_f1": 0.27822004231871594
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.6925,
+      "macro_f1": 0.6665061679320664,
+      "train_seconds": 594.2,
+      "n_parameters": 595154,
+      "baselines": {
+        "majority": {
+          "accuracy": 0.02,
+          "macro_f1": 0.000784313725490196
+        },
+        "logreg": {
+          "accuracy": 0.465,
+          "macro_f1": 0.42934710989045355
+        },
+        "knn": {
+          "accuracy": 0.3225,
+          "macro_f1": 0.29758867818045887
+        }
+      }
+    },
+    {
+      "fold": 5,
+      "accuracy": 0.6275,
+      "macro_f1": 0.6026054865327312,
+      "train_seconds": 594.5,
+      "n_parameters": 595154,
+      "baselines": {
+        "majority": {
+          "accuracy": 0.02,
+          "macro_f1": 0.000784313725490196
+        },
+        "logreg": {
+          "accuracy": 0.3925,
+          "macro_f1": 0.37250855645902087
+        },
+        "knn": {
+          "accuracy": 0.3025,
+          "macro_f1": 0.26637258414100523
+        }
+      }
+    }
+  ],
+  "summary": {
+    "n_folds": 5,
+    "cnn_accuracy_mean": 0.649,
+    "cnn_accuracy_std": 0.02637470378980588,
+    "cnn_macro_f1_mean": 0.6311079196300626,
+    "cnn_macro_f1_std": 0.02402981174096992,
+    "train_seconds_mean": 580.625,
+    "chance_accuracy": 0.02
+  },
+  "baselines": {
+    "majority": {
+      "per_fold": [
+        {
+          "fold": 1,
+          "accuracy": 0.02,
+          "macro_f1": 0.000784313725490196
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.02,
+          "macro_f1": 0.000784313725490196
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.02,
+          "macro_f1": 0.000784313725490196
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.02,
+          "macro_f1": 0.000784313725490196
+        },
+        {
+          "fold": 5,
+          "accuracy": 0.02,
+          "macro_f1": 0.000784313725490196
+        }
+      ],
+      "accuracy_mean": 0.02,
+      "accuracy_std": 0.0
+    },
+    "logreg": {
+      "per_fold": [
+        {
+          "fold": 1,
+          "accuracy": 0.41,
+          "macro_f1": 0.40078783195387047
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.3525,
+          "macro_f1": 0.344950442230628
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.44,
+          "macro_f1": 0.4231491136883471
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.465,
+          "macro_f1": 0.42934710989045355
+        },
+        {
+          "fold": 5,
+          "accuracy": 0.3925,
+          "macro_f1": 0.37250855645902087
+        }
+      ],
+      "accuracy_mean": 0.41200000000000003,
+      "accuracy_std": 0.0433517589031864
+    },
+    "knn": {
+      "per_fold": [
+        {
+          "fold": 1,
+          "accuracy": 0.3525,
+          "macro_f1": 0.3227920358302934
+        },
+        {
+          "fold": 2,
+          "accuracy": 0.345,
+          "macro_f1": 0.3152192171538248
+        },
+        {
+          "fold": 3,
+          "accuracy": 0.3225,
+          "macro_f1": 0.27822004231871594
+        },
+        {
+          "fold": 4,
+          "accuracy": 0.3225,
+          "macro_f1": 0.29758867818045887
+        },
+        {
+          "fold": 5,
+          "accuracy": 0.3025,
+          "macro_f1": 0.26637258414100523
+        }
+      ],
+      "accuracy_mean": 0.329,
+      "accuracy_std": 0.019968725547715848
+    }
+  },
+  "per_class": {
+    "dog": {
+      "accuracy": 0.825,
+      "n": 40
+    },
+    "rooster": {
+      "accuracy": 0.9,
+      "n": 40
+    },
+    "pig": {
+      "accuracy": 0.375,
+      "n": 40
+    },
+    "cow": {
+      "accuracy": 0.775,
+      "n": 40
+    },
+    "frog": {
+      "accuracy": 0.75,
+      "n": 40
+    },
+    "cat": {
+      "accuracy": 0.625,
+      "n": 40
+    },
+    "hen": {
+      "accuracy": 0.525,
+      "n": 40
+    },
+    "insects": {
+      "accuracy": 0.625,
+      "n": 40
+    },
+    "sheep": {
+      "accuracy": 0.75,
+      "n": 40
+    },
+    "crow": {
+      "accuracy": 0.75,
+      "n": 40
+    },
+    "rain": {
+      "accuracy": 0.775,
+      "n": 40
+    },
+    "sea_waves": {
+      "accuracy": 0.775,
+      "n": 40
+    },
+    "crackling_fire": {
+      "accuracy": 0.675,
+      "n": 40
+    },
+    "crickets": {
+      "accuracy": 0.85,
+      "n": 40
+    },
+    "chirping_birds": {
+      "accuracy": 0.7,
+      "n": 40
+    },
+    "water_drops": {
+      "accuracy": 0.25,
+      "n": 40
+    },
+    "wind": {
+      "accuracy": 0.6,
+      "n": 40
+    },
+    "pouring_water": {
+      "accuracy": 0.8,
+      "n": 40
+    },
+    "toilet_flush": {
+      "accuracy": 0.825,
+      "n": 40
+    },
+    "thunderstorm": {
+      "accuracy": 0.925,
+      "n": 40
+    },
+    "crying_baby": {
+      "accuracy": 0.85,
+      "n": 40
+    },
+    "sneezing": {
+      "accuracy": 0.825,
+      "n": 40
+    },
+    "clapping": {
+      "accuracy": 0.675,
+      "n": 40
+    },
+    "breathing": {
+      "accuracy": 0.5,
+      "n": 40
+    },
+    "coughing": {
+      "accuracy": 0.525,
+      "n": 40
+    },
+    "footsteps": {
+      "accuracy": 0.525,
+      "n": 40
+    },
+    "laughing": {
+      "accuracy": 0.325,
+      "n": 40
+    },
+    "brushing_teeth": {
+      "accuracy": 0.675,
+      "n": 40
+    },
+    "snoring": {
+      "accuracy": 0.9,
+      "n": 40
+    },
+    "drinking_sipping": {
+      "accuracy": 0.3,
+      "n": 40
+    },
+    "door_wood_knock": {
+      "accuracy": 0.975,
+      "n": 40
+    },
+    "mouse_click": {
+      "accuracy": 0.575,
+      "n": 40
+    },
+    "keyboard_typing": {
+      "accuracy": 0.775,
+      "n": 40
+    },
+    "door_wood_creaks": {
+      "accuracy": 0.225,
+      "n": 40
+    },
+    "can_opening": {
+      "accuracy": 0.825,
+      "n": 40
+    },
+    "washing_machine": {
+      "accuracy": 0.375,
+      "n": 40
+    },
+    "vacuum_cleaner": {
+      "accuracy": 0.575,
+      "n": 40
+    },
+    "clock_alarm": {
+      "accuracy": 0.875,
+      "n": 40
+    },
+    "clock_tick": {
+      "accuracy": 0.725,
+      "n": 40
+    },
+    "glass_breaking": {
+      "accuracy": 0.725,
+      "n": 40
+    },
+    "helicopter": {
+      "accuracy": 0.05,
+      "n": 40
+    },
+    "chainsaw": {
+      "accuracy": 0.725,
+      "n": 40
+    },
+    "siren": {
+      "accuracy": 0.9,
+      "n": 40
+    },
+    "car_horn": {
+      "accuracy": 0.65,
+      "n": 40
+    },
+    "engine": {
+      "accuracy": 0.15,
+      "n": 40
+    },
+    "train": {
+      "accuracy": 0.4,
+      "n": 40
+    },
+    "church_bells": {
+      "accuracy": 0.925,
+      "n": 40
+    },
+    "airplane": {
+      "accuracy": 0.475,
+      "n": 40
+    },
+    "fireworks": {
+      "accuracy": 0.55,
+      "n": 40
+    },
+    "hand_saw": {
+      "accuracy": 0.8,
+      "n": 40
+    }
+  },
+  "n_predictions": 2000,
+  "top_confusions": [
+    {
+      "true": "water_drops",
+      "predicted": "clock_tick",
+      "count": 11
+    },
+    {
+      "true": "helicopter",
+      "predicted": "airplane",
+      "count": 9
+    },
+    {
+      "true": "footsteps",
+      "predicted": "fireworks",
+      "count": 8
+    },
+    {
+      "true": "helicopter",
+      "predicted": "wind",
+      "count": 8
+    },
+    {
+      "true": "brushing_teeth",
+      "predicted": "pouring_water",
+      "count": 7
+    },
+    {
+      "true": "engine",
+      "predicted": "rain",
+      "count": 7
+    },
+    {
+      "true": "engine",
+      "predicted": "helicopter",
+      "count": 7
+    },
+    {
+      "true": "coughing",
+      "predicted": "sneezing",
+      "count": 7
+    },
+    {
+      "true": "hen",
+      "predicted": "laughing",
+      "count": 6
+    },
+    {
+      "true": "airplane",
+      "predicted": "wind",
+      "count": 6
+    },
+    {
+      "true": "clapping",
+      "predicted": "clock_tick",
+      "count": 6
+    },
+    {
+      "true": "train",
+      "predicted": "wind",
+      "count": 5
+    },
+    {
+      "true": "vacuum_cleaner",
+      "predicted": "chainsaw",
+      "count": 5
+    },
+    {
+      "true": "fireworks",
+      "predicted": "thunderstorm",
+      "count": 5
+    },
+    {
+      "true": "airplane",
+      "predicted": "helicopter",
+      "count": 5
+    }
+  ]
+}

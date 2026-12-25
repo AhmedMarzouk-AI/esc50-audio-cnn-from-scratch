@@ -1,0 +1,10 @@
+# Core scientific stack
+numpy>=1.26,<3
+scipy>=1.11
+scikit-learn>=1.4
+# Model training. The CPU wheel is enough: no GPU is required anywhere in this repo.
+torch>=2.2
+# Figures
+matplotlib>=3.8
+# Tests
+pytest>=8.0

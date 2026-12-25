@@ -1,0 +1,21 @@
+{
+  "fold": 2,
+  "accuracy": 0.635,
+  "macro_f1": 0.6210869450915217,
+  "train_seconds": 572.8,
+  "n_parameters": 595154,
+  "baselines": {
+    "majority": {
+      "accuracy": 0.02,
+      "macro_f1": 0.000784313725490196
+    },
+    "logreg": {
+      "accuracy": 0.3525,
+      "macro_f1": 0.344950442230628
+    },
+    "knn": {
+      "accuracy": 0.345,
+      "macro_f1": 0.3152192171538248
+    }
+  }
+}
